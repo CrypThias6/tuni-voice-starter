@@ -1,0 +1,21 @@
+{
+  "name": "tuni-voice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scan a QR code and talk with Tuni over Grok realtime voice.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "node --test",
+    "lint": "node scripts/lint.mjs",
+    "build": "node scripts/build.mjs",
+    "qr": "node scripts/qr.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12",
+    "qrcode": "^1.5.4"
+  }
+}

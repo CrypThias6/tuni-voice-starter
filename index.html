@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f0ea">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Talk to Tuni</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body data-state="idle">
+  <main class="stage">
+    <header class="intro">
+      <p class="kicker">Voice</p>
+      <h1 id="name">Tuni</h1>
+      <p class="lede">Tap once and talk. Tap again to hang&nbsp;up.</p>
+      <p class="hint">Headphones keep the microphone from hearing Tuni.</p>
+    </header>
+    <div id="captions" class="captions" aria-live="polite" aria-relevant="additions text"></div>
+    <div class="dock">
+      <button id="talk" class="talk" type="button" data-state="idle" data-live="false" aria-label="Tap to talk to Tuni">
+        <svg class="wave" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M3 10v4M7.5 6v12M12 3v18M16.5 7v10M21 10v4"/>
+        </svg>
+        <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      </button>
+      <p id="status" class="status" role="status">Tap to talk to Tuni</p>
+    </div>
+    <footer class="foot"><a href="/qr">Print a QR code</a></footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

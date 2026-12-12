@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f0ea">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex">
+  <title>Talk to Tuni</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body class="qr-page">
+  <main class="sheet">
+    <h1>Talk to Tuni</h1>
+    <div class="frame">
+      <canvas id="code" width="320" height="320" aria-label="QR code that opens the voice page"></canvas>
+    </div>
+    <p id="address" class="address"></p>
+    <p id="qr-note" class="qr-note">Point a phone camera at this code. It opens the voice page.</p>
+    <button id="download" class="ghost noprint" type="button">Download PNG</button>
+    <a class="back noprint" href="/">Back to Tuni</a>
+  </main>
+  <script src="/vendor/qrcode.js"></script>
+  <script src="/qr.js"></script>
+</body>
+</html>
